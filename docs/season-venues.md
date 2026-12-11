@@ -10,6 +10,7 @@ nav_order: 4
 Региональный этап олимпиады 2026/27 учебного года проводится в субъектах Российской Федерации, региональные организаторы которых получили доступ в личный кабинет субъекта. В таблице перечислены такие регионы, ссылки на их страницы олимпиады и контакты региональных организаторов. Сведения приведены по данным заявок региональных организаторов по состоянию на 11 декабря 2026 года.
 
 <!-- venues:table:start -->
+
 | Регион | Региональный сайт | Телефон | Электронная почта |
 |:---|:---|:---|:---|
 | Белгородская область | <a href="http://www.aucentr.ru">www.aucentr.ru</a> | +7 472 277-81-92 | <a href="mailto:algoritmuspehacentr@belgov.ru">algoritmuspehacentr@belgov.ru</a> |
@@ -43,6 +44,7 @@ nav_order: 4
 | Свердловская область | <a href="https://zsfond.ru/olimpiady/olimpiada-imeni-dzh-k-maksvella/">zsfond.ru</a> | +7 343 288-74-63 | <a href="mailto:contact@zsfond.ru">contact@zsfond.ru</a> |
 | Федеральная территория «Сириус» | <a href="https://lyceum.sirius.ru">lyceum.sirius.ru</a> | +7 862 241-98-44 доб. 4783<br>+7 938 471-63-92 | <a href="mailto:Olimp.ls@sirius.ru">Olimp.ls@sirius.ru</a> |
 | Ярославская область | <a href="https://newschool-yar.ru/component/content/article/олимпиады-и-конкурсы?catid=13#региональный-этап-олимпиады-школьников-по-физике-имени-дж-к-максвелла">newschool-yar.ru</a> | +7 485 228-98-26 | <a href="mailto:newschool@newschool.yar.ru">newschool@newschool.yar.ru</a> |
+
 <!-- venues:table:end -->
 
 Список пополняется по мере подключения регионов. Если вашего региона нет в таблице, обратитесь в региональный орган управления образованием: заявка на участие субъекта подаётся организатором регионального этапа ([Требования, пп. 9–14](/docs/trebovaniya-re/#p9)).
