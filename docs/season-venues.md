@@ -7,4 +7,42 @@ nav_order: 4
 
 ## Площадки регионального этапа
 
-Перечень площадок будет опубликован по итогам их регистрации.
+Региональный этап олимпиады 2026/27 учебного года проводится в субъектах Российской Федерации, региональные организаторы которых получили доступ в личный кабинет субъекта. В таблице перечислены такие регионы, ссылки на их страницы олимпиады и контакты региональных организаторов. Сведения приведены по данным заявок региональных организаторов по состоянию на 11 декабря 2026 года.
+
+<!-- venues:table:start -->
+| Регион | Региональный сайт | Телефон | Электронная почта |
+|:---|:---|:---|:---|
+| Белгородская область | <a href="http://www.aucentr.ru">www.aucentr.ru</a> | +7 472 277-81-92 | <a href="mailto:algoritmuspehacentr@belgov.ru">algoritmuspehacentr@belgov.ru</a> |
+| Брянская область | <a href="http://newhq.b-edu.ru/">newhq.b-edu.ru</a> | +7 483 250-51-83 | <a href="mailto:edu@hq.b-edu.ru">edu@hq.b-edu.ru</a> |
+| Волгоградская область | <a href="https://политехдетям.рф/maxwell">политехдетям.рф</a> | +7 844 224-84-21<br>+7 937 724-84-21 | <a href="mailto:olymp@vstu.ru">olymp@vstu.ru</a> |
+| Еврейская автономная область | <a href="https://coko-eao.ru/">coko-eao.ru</a><br><a href="https://antares-eao.ru/">antares-eao.ru</a> | +7 924 648-20-72<br>+7 964 826-94-87 | <a href="mailto:coko_eao@mail.ru">coko_eao@mail.ru</a><br><a href="mailto:molodeg.eao@mail.ru">molodeg.eao@mail.ru</a> |
+| Калининградская область | <a href="https://keo-olimp.gov39.ru/index.html">keo-olimp.gov39.ru</a> | +7 991 485-01-56 | <a href="mailto:vsosh@shili39.ru">vsosh@shili39.ru</a> |
+| Кировская область | <a href="https://olimp43.ru">olimp43.ru</a> | +7 833 271-10-45 | <a href="mailto:olimp@cdoosh.ru">olimp@cdoosh.ru</a> |
+| Костромская область | <a href="https://cdoosh.gosuslugi.ru/">cdoosh.gosuslugi.ru</a> | +7 494 237-06-33 | <a href="mailto:cdod@org.kostroma.gov.ru">cdod@org.kostroma.gov.ru</a> |
+| Краснодарский край | <a href="https://prisma23.ru/pages/olimp/olimp_maksvella/">prisma23.ru</a> | +7 861 990-76-07 доб. 220 | <a href="mailto:olimp@prisma23.ru">olimp@prisma23.ru</a> |
+| Курская область | <a href="https://uspeh-cod46.ru/vsosh/2-uncategorised/3436-olimpiada-po-fizike-imeni-dzh-kl-maksvella-26-27.html">uspeh-cod46.ru</a> | +7 471 278-78-94 | <a href="mailto:uspeh-cod46.vsosh@mail.ru">uspeh-cod46.vsosh@mail.ru</a> |
+| Ленинградская область | <a href="https://center-intellect.ru/regionalnyy-olimpiadnyy-tsentr/olimpiady/olimpiada-maksvella/">center-intellect.ru</a> | +7 812 434-92-26 | <a href="mailto:nmo@center-intellect.ru">nmo@center-intellect.ru</a> |
+| Москва | <a href="https://mosphys.olimpiada.ru/maxwell">mosphys.olimpiada.ru</a> | +7 915 231-63-17 | <a href="mailto:phys@mosolymp.ru">phys@mosolymp.ru</a> |
+| Московская область | <a href="https://olympmo.ru/maxwell-2026-2027.html">olympmo.ru</a> | +7 495 274-44-44 доб. 555 | <a href="mailto:olympmo@primakov.school">olympmo@primakov.school</a> |
+| Новгородская область | <a href="https://центронфим.рф/activity/vsosh/regionalnyy-etap1/">центронфим.рф</a> | +7 816 267-85-84 | <a href="mailto:onfim.vsosh@gimnazium.ru">onfim.vsosh@gimnazium.ru</a> |
+| Новосибирская область | <a href="https://olymp.detinso.ru/vserossiiskie-meropr/olimpiada-shkolnikov-po-fizike-imeni-dzh-kl-maksvella/">olymp.detinso.ru</a> | +7 383 201-36-96 | <a href="mailto:evl@donso.su">evl@donso.su</a> |
+| Омская область | <a href="https://minobraz-omsk.gosuslugi.ru/">minobraz-omsk.gosuslugi.ru</a><br><a href="https://sirius55.obr55.ru/2026-2027-учебный-год-5/">sirius55.obr55.ru</a> | +7 381 235-70-00 доб. 2704 | <a href="mailto:educate@minobraz.omskportal.ru">educate@minobraz.omskportal.ru</a> |
+| Оренбургская область | <a href="https://minobr.orb.ru/activity/64442/">minobr.orb.ru</a> | +7 353 250-08-55 | <a href="mailto:minobr@mail.orb.ru">minobr@mail.orb.ru</a> |
+| Орловская область | <a href="https://obr57.ru/1e573a09-67f5-4d35-9930-f506ebeac618/">obr57.ru</a> | +7 486 259-82-90 | <a href="mailto:pr_obraz@adm.orel.ru">pr_obraz@adm.orel.ru</a> |
+| Пензенская область | <a href="https://minobr.pnzreg.ru/taill/vserossiyskaya-olimpiada-shkolnikov/">minobr.pnzreg.ru</a><br><a href="https://licpnz.ru/index/regionalnyj_i_zakljuchitelnyj_ehtap_vsosh/0-801">licpnz.ru</a> | +7 965 633-83-85 | <a href="mailto:Svetlana112014@yandex.ru">Svetlana112014@yandex.ru</a> |
+| Пермский край | <a href="https://regionolymp.ru/олимпиада-им-джеймса-кларка-максвелл/">regionolymp.ru</a> | +7 342 214-14-18 доб. 709 | <a href="mailto:olimp.pk@academy-1.permkrai.ru">olimp.pk@academy-1.permkrai.ru</a> |
+| Псковская область | <a href="https://geniuscentr.pskovedu.ru/">geniuscentr.pskovedu.ru</a> | +7 811 266-19-80 | <a href="mailto:geniuscentr@mail.ru">geniuscentr@mail.ru</a> |
+| Республика Алтай | <a href="https://altaysirius.ru/olymp/olimpiada-po-fizike-im-dzh-kl-maksvella#maxwell-altai">altaysirius.ru</a> | +7 388 224-70-91 | <a href="mailto:altay.sirius@mail.ru">altay.sirius@mail.ru</a> |
+| Республика Коми | <a href="https://vsoh.ricoko.ru/contact/">vsoh.ricoko.ru</a> | +7 821 228-64-12 доб. 305, 300, 302 | <a href="mailto:olimpiada.komi@yandex.ru">olimpiada.komi@yandex.ru</a> |
+| Республика Марий Эл | <a href="http://edu.mari.ru/school/DocLib4/Forms/AllItems.aspx?PageView=Shared">edu.mari.ru</a> | +7 836 231-00-16 доб. 221 | <a href="mailto:mon-smirnova.na@mari-el.gov.ru">mon-smirnova.na@mari-el.gov.ru</a> |
+| Республика Мордовия | <a href="https://pedagog13.gosuslugi.ru/o-nas/vsosh-respublika-mordoviya-2026-2027/regionalnyy-etap/">pedagog13.gosuslugi.ru</a> | +7 834 232-17-35 | <a href="mailto:codrm.ped13@e-mordovia.ru">codrm.ped13@e-mordovia.ru</a> |
+| Республика Хакасия | <a href="https://altair19.ru/olimpiada-shkolnikov-po-fizike-im-dzh-k-maksvella-v-20262027-uchebnom-godu-1">altair19.ru</a> | +7 390 224-84-01 | <a href="mailto:altair@r-19.ru">altair@r-19.ru</a> |
+| Рязанская область | <a href="https://62cod.ru/">62cod.ru</a> | +7 491 221-00-34 | <a href="mailto:cod.olimp@yandex.ru">cod.olimp@yandex.ru</a> |
+| Самарская область | <a href="https://lap-samara.ru/">lap-samara.ru</a> | +7 846 995-42-45 | <a href="mailto:AnanchenkoOlga@mail.ru">AnanchenkoOlga@mail.ru</a> |
+| Саратовская область | <a href="https://olymp.soiro.ru/">olymp.soiro.ru</a> | +7 845 228-25-23 доб. 108<br>+7 845 249-19-60 | <a href="mailto:olimpiada@soiro.ru">olimpiada@soiro.ru</a> |
+| Свердловская область | <a href="https://zsfond.ru/olimpiady/olimpiada-imeni-dzh-k-maksvella/">zsfond.ru</a> | +7 343 288-74-63 | <a href="mailto:contact@zsfond.ru">contact@zsfond.ru</a> |
+| Федеральная территория «Сириус» | <a href="https://lyceum.sirius.ru">lyceum.sirius.ru</a> | +7 862 241-98-44 доб. 4783<br>+7 938 471-63-92 | <a href="mailto:Olimp.ls@sirius.ru">Olimp.ls@sirius.ru</a> |
+| Ярославская область | <a href="https://newschool-yar.ru/component/content/article/олимпиады-и-конкурсы?catid=13#региональный-этап-олимпиады-школьников-по-физике-имени-дж-к-максвелла">newschool-yar.ru</a> | +7 485 228-98-26 | <a href="mailto:newschool@newschool.yar.ru">newschool@newschool.yar.ru</a> |
+<!-- venues:table:end -->
+
+Список пополняется по мере подключения регионов. Если вашего региона нет в таблице, обратитесь в региональный орган управления образованием: заявка на участие субъекта подаётся организатором регионального этапа ([Требования, пп. 9–14](/docs/trebovaniya-re/#p9)).
