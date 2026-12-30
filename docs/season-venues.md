@@ -7,7 +7,7 @@ nav_order: 4
 
 ## Площадки регионального этапа
 
-Региональный этап олимпиады 2026/27 учебного года проводится в субъектах Российской Федерации, региональные организаторы которых получили доступ в личный кабинет субъекта. В таблице перечислены такие регионы, ссылки на их страницы олимпиады и контакты региональных организаторов. Сведения приведены по данным заявок региональных организаторов по состоянию на 28 декабря 2026 года.
+Региональный этап олимпиады 2026/27 учебного года проводится в субъектах Российской Федерации, региональные организаторы которых получили доступ в личный кабинет субъекта. В таблице перечислены такие регионы, ссылки на их страницы олимпиады и контакты региональных организаторов. Сведения приведены по данным заявок региональных организаторов по состоянию на 30 декабря 2026 года.
 
 <!-- venues:table:start -->
 
@@ -27,6 +27,7 @@ nav_order: 4
 | Забайкальский край | <a href="https://evrikachita.ru/regional_stage">evrikachita.ru</a> | +7 302 221-83-40 | <a href="mailto:evrika_vsosh@evrikachita.ru">evrika_vsosh@evrikachita.ru</a> |
 | Ивановская область | <a href="https://iv-edu.ru/olympiad/regional-stage/">iv-edu.ru</a> | +7 493 241-22-52 доб. 215 | <a href="mailto:vsosh-37@mail.ru">vsosh-37@mail.ru</a> |
 | Иркутская область | <a href="https://perseusirk.ru">perseusirk.ru</a> | +7 395 244-50-44 доб. 2 | <a href="mailto:olimp@perseusirk.ru">olimp@perseusirk.ru</a> |
+| Кабардино-Балкарская Республика | <a href="https://antareskbr.ru/">antareskbr.ru</a> | +7 938 694-77-22 | <a href="mailto:antares.olimp@mail.ru">antares.olimp@mail.ru</a> |
 | Калининградская область | <a href="https://keo-olimp.gov39.ru/index.html">keo-olimp.gov39.ru</a> | +7 991 485-01-56 | <a href="mailto:vsosh@shili39.ru">vsosh@shili39.ru</a> |
 | Калужская область | <a href="https://vsosh40.ru/">vsosh40.ru</a> | +7 991 214-99-89 | <a href="mailto:vsosh-kaluga@yandex.ru">vsosh-kaluga@yandex.ru</a><br><a href="mailto:tjapkina@adm.kaluga.ru">tjapkina@adm.kaluga.ru</a> |
 | Камчатский край | <a href="https://voshod41.ru/">voshod41.ru</a> | +7 415 221-59-60 доб. 212 | <a href="mailto:akar_@mail.ru">akar_@mail.ru</a><br><a href="mailto:crodevrika@mail.ru">crodevrika@mail.ru</a> |
@@ -89,6 +90,8 @@ nav_order: 4
 | Чувашская Республика — Чувашия | <a href="https://etker.rchuv.ru/bannernaya-setj/vserossijskaya-olimpiada-shkoljnikov/regionaljnij-etap-vserossijskoj-olimpiadi-shkoljni/">etker.rchuv.ru</a> | +7 919 972-42-35 | <a href="mailto:etker.olimp@yandex.ru">etker.olimp@yandex.ru</a> |
 | Ямало-Ненецкий автономный округ | <a href="https://riro.yanao.ru/activity/87130/">riro.yanao.ru</a> | +7 922 286-52-78 | <a href="mailto:slu@riroyanao.ru">slu@riroyanao.ru</a> |
 | Ярославская область | <a href="https://newschool-yar.ru/component/content/article/олимпиады-и-конкурсы?catid=13#региональный-этап-олимпиады-школьников-по-физике-имени-дж-к-максвелла">newschool-yar.ru</a> | +7 485 228-98-26 | <a href="mailto:newschool@newschool.yar.ru">newschool@newschool.yar.ru</a> |
+
+**Заявки поступили, в данный момент заявки находятся на верификации:** Амурская область, Республика Дагестан.
 
 <!-- venues:table:end -->
 
